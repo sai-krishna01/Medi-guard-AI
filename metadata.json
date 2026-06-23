@@ -1,0 +1,6 @@
+{
+  "name": "MediGuard AI",
+  "description": "Smart AI-powered medication companion, reminder, scanner, and voice care assistant for elderly users and family caregivers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
